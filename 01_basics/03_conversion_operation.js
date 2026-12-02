@@ -25,3 +25,33 @@ let somenumber = 33
 let stringnumber = String(somenumber)
 console.log(stringnumber)
 console.log(typeof stringnumber)
+
+//--------------OPERATIONS----------------
+let value = 3
+let negvalue = -value
+console.log(negvalue)
+
+// console.log(2+3)
+// console.log(2-2)
+// console.log(2*3)
+// console.log(2/2)
+// console.log(2**2)
+// console.log(2%2)
+// console.log(3+3)
+
+let str1 = "hello"
+let str2 = "shaurya"
+let str = str1+str2
+console.log(str)
+
+//incorrect
+console.log("1" + 2)
+console.log(1+"2")
+console.log("1"+ 2+2)
+console.log(1+2+"2")
+// correct - use brackets
+console.log((1+2)*3%3)
+
+console.log(+true)
+//console.log(true+)
+console.log(+"")
